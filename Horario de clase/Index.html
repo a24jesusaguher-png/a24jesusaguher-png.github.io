@@ -3,15 +3,19 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="author" content="TU NOMBRE">
+    <meta name="author" content="Jesus Aguirrezabal">
     <meta name="description" content="Horario de clase de 2SMR">
     <meta name="keywords" content="horario, clase, 2SMR">
     <title>Mi horario de clase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
 
-    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body>
+<body class="class-schedule">
 
     <header>
         <h1>Mi horario de clase</h1>
@@ -28,7 +32,7 @@
         <p>Mi horario de clase</p>
 
         <table>
-
+            <thead>
             <tr>
                 <th>Hora</th>
                 <th>Lunes</th>
@@ -37,7 +41,8 @@
                 <th>Jueves</th>
                 <th>Viernes</th>
             </tr>
-
+            </thead>
+            <tbody>
             <tr>
                 <td class="hora">8:15 - 9:15</td>
 
@@ -233,7 +238,7 @@
                     Fin del horario de clase
                 </td>
             </tr>
-
+            </tbody>
         </table>
 
     </main>
